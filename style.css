@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@layer utilities {
+  /* 도트 이미지가 흐릿해지지 않게 처리 */
+  .pixelated {
+    image-rendering: pixelated;
+    image-rendering: -moz-crisp-edges;
+    image-rendering: crisp-edges;
+  }
+}
+
+/* 애니메이션 효과 */
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+.animate-spin-slow {
+  animation: spin-slow 20s linear infinite;
+}
